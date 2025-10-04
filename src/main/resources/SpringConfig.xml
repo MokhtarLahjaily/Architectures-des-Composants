@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+    <bean id="cal1" class="ma.lahjaily.springxml.dao.CalculV1"></bean>
+    <bean id="cal2" class="ma.lahjaily.springxml.dao.CalculV2"></bean>
+    <bean id="gestion" class="ma.lahjaily.springxml.metier.Gestion">
+        <property name="cal" ref="cal1"></property>
+    </bean>
+</beans>
